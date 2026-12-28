@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-light.svg" alt="Sean Palacay — Technical Lead and Applied AI engineer. RAG systems, TypeScript platforms, production AI." width="100%">
+  <img src="./assets/hero-light.svg" alt="Palux — Sean Jethro Palacay, Technical Lead and Applied AI engineer. RAG systems, TypeScript platforms, production AI." width="100%">
 </picture>
 
 <picture>
