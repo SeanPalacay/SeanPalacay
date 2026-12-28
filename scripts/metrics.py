@@ -104,6 +104,9 @@ def fetch():
 def main():
     if os.environ.get("GITHUB_TOKEN"):
         total, active = fetch()
+        if total == 0:  # data hidden (e.g. token lacks access): keep the last good images
+            print("no contribution data returned; leaving counters unchanged")
+            return
     else:  # local preview
         total, active = int(os.environ.get("DEMO_TOTAL", 2721)), int(os.environ.get("DEMO_ACTIVE", 354))
     years = max(1, (datetime.date.today() - CAREER_START).days // 365)
