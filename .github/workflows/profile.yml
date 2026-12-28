@@ -15,23 +15,35 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      # Personal token (classic, read:user). Needed because the profile is private:
+      # only you can read your own contribution data.
+      PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
+      - name: Skip until PROFILE_TOKEN exists (keeps the last good images)
+        if: env.PROFILE_TOKEN == ''
+        run: echo "::warning::Add a PROFILE_TOKEN secret to refresh the counters and snake."
+
       - name: Live counters (years, contributions, active days)
+        if: env.PROFILE_TOKEN != ''
         run: python3 scripts/metrics.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           GH_LOGIN: ${{ github.repository_owner }}
 
       - uses: Platane/snk/svg-only@v3
+        if: env.PROFILE_TOKEN != ''
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.PROFILE_TOKEN }}
           outputs: |
             dist/snake-light.svg?color_snake=#0a0a0a&color_dots=#f5f5f5,#d4d4d4,#a3a3a3,#525252,#171717
             dist/snake-dark.svg?color_snake=#fafafa&color_dots=#161616,#2e2e2e,#525252,#a3a3a3,#e5e5e5
 
       - name: Commit refreshed assets
+        if: env.PROFILE_TOKEN != ''
         run: |
           cp dist/snake-light.svg dist/snake-dark.svg assets/
           git config user.name "github-actions[bot]"
