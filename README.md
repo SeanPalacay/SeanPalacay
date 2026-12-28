@@ -7,7 +7,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg">
-  <img src="./assets/metrics-light.svg" alt="5 years shipping. 2,721 contributions in 2026. 50 repositories contributed to. Led teams of up to 5 developers." width="100%">
+  <img src="./assets/metrics-light.svg" alt="5 years shipping, contributions and active days over the last 12 months, led teams of up to 5 developers." width="100%">
 </picture>
 
 <picture>
