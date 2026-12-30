@@ -5,15 +5,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg">
-  <img src="./assets/metrics-light.svg" alt="5 years shipping, contributions and active days over the last 12 months, led teams of up to 5 developers." width="100%">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/lux-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/lux-light.svg">
-  <img src="./assets/lux-light.svg" alt="Lux, Sean's holographic orb bot, talking in a pixel speech bubble: Hey, I'm Lux. Sean's build bot. He's the human one. He ships RAG systems and TypeScript platforms. His RAG template runs two gov chatbots. Scroll down. The stack is right below." width="100%">
+  <img src="./assets/lux-light.svg" alt="Lux, Sean's holographic orb bot, talking in a pixel speech bubble: Hey, I'm Lux. Sean's build bot. He's the human one. He ships RAG systems and TypeScript platforms. He builds AI agents and RAG pipelines. Scroll down. The stack is right below." width="100%">
 </picture>
 
 <picture>
