@@ -11,6 +11,12 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lux-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/lux-light.svg">
+  <img src="./assets/lux-light.svg" alt="Lux, Sean's holographic orb bot, talking in a pixel speech bubble: Hey, I'm Lux. Sean's build bot. He's the human one. He ships RAG systems and TypeScript platforms. His RAG template runs two gov chatbots. Scroll down. The stack is right below." width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/orbit-light.svg">
   <img src="./assets/orbit-light.svg" alt="Tech stack. Strongest: Next.js, NestJS, TypeScript, React. Backend, data and AI: Python, FastAPI, Laravel, PostgreSQL, Redis, Anthropic. Ship and run: Docker, GitHub Actions, Vercel, Flutter, Tailwind, Node.js, Prisma, Supabase." width="100%">
